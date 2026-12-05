@@ -3,6 +3,28 @@ namespace RSLib.CSharp.Extensions
     public static class FloatExtensions
     {
         /// <summary>
+        /// Returns the square of the value.
+        /// For example, the square of 3 is 9 (3 * 3).
+        /// </summary>
+        /// <param name="value">Source value to get the square of.</param>
+        /// <returns>Squared value.</returns>
+        public static float Squared(this float value)
+        {
+            return value * value;
+        }
+        
+        /// <summary>
+        /// Returns the cube of the value.
+        /// For example, the cube of 3 is 27 (3 * 3 * 3).
+        /// </summary>
+        /// <param name="value">Source value to get the cube of.</param>
+        /// <returns>Cubed value.</returns>
+        public static float Cubed(this float value)
+        {
+            return value * value * value;
+        }
+        
+        /// <summary>
         /// Returns the fractional part of a value.
         /// For example, the fractional part of 5.64f is 0.64f.
         /// </summary>
